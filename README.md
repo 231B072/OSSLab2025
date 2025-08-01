@@ -1,1 +1,5 @@
 # OSSLab2025
+# LAB EXERCISE 1 #
+Name: ASHMIT KATIYAR
+Er No: 231B072
+Email: 231b072@juetguna.in
